@@ -1,3 +1,4 @@
+
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:pas_flutter/controller/menu_darwer_controller.dart';
@@ -10,7 +11,7 @@ class MenuDrawer extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Menu Drawer')),
+      appBar: AppBar(title: const Text('Menu Drawer'), backgroundColor: Colors.blue, foregroundColor: Colors.white),
       drawer: Drawer(
         child: ListView(
           padding: EdgeInsets.zero,

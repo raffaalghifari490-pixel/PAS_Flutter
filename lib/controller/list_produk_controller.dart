@@ -6,37 +6,37 @@ class ListProdukController extends GetxController {
   RxList<ProdukModel> listProduk = [
     ProdukModel(
       nama: "Nasi Goreng Spesial",
-      harga: 25.000,
+      harga: 25000,
       deskripsi: "Nasi goreng bumbu rempah dengan telur mata sapi, ayam suwir, dan kerupuk.",
-      gambar: "https://www.oppo.com/content/dam/oppo_com/oppo/product-asset-library/reno/reno15-series/en/reno15/white-darkblue-blue/v2/assets/images-design-phone-mo-1-85-6c98e0.png.webp",
+      gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmEW68PvW4szQbq1xi59Rjjeo6ff8BO3rlGzBf0nkDcQ&s=10",
     ),
 
     ProdukModel(
       nama: "Ayam Bakar Madu",
-      harga: 30.000,
+      harga: 30000,
       deskripsi: "Ayam bakar olesan madu murni lengkap dengan sambal terasi dan lalapan.",
-      gambar: "https://files.eci.id/documents/product/best/websm-s931blgcxidgr/1739441617-1.webp",
+      gambar: "https://buckets.sasa.co.id/v1/AUTH_Assets/Assets/p/website/medias/page_medias/Screen_Shot_2023-01-09_at_17_40_36_(1)_(1)_(1)_(1)_(1)_(1)_(1)_(1).png",
     ),
 
     ProdukModel(
       nama: "Sate Ayam Madura",
-      harga: 28.000,
+      harga: 28000,
       deskripsi: "10 tusuk sate ayam daging pilihan dengan siraman bumbu kacang kental.",
-      gambar: "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-ultramarine-select-202409",
+      gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsasTwMB-scCCXN3FPR0gQh5P9QW00bohgwfnEi8al3A&s=10",
     ),
 
     ProdukModel(
       nama: "Mie Ayam Bakso",
-      harga: 20.000,
+      harga: 20000,
       deskripsi: "Mie kenyal dengan topping ayam kecap, sawi hijau, dan 2 butir bakso sapi.",
-      gambar: "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-ultramarine-select-202409",
+      gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKkLkULu1spUBR-C_Izpm9MNDoZD_eT4uIEiw1t8usDoSsHzqjRUPi_S7Y&s=10",
     ),
 
     ProdukModel(
       nama: "Es Teh Manis Jumbo",
-      harga: 8.000,
+      harga: 8000,
       deskripsi: "Minuman teh melati segar dengan gula asli dan es batu kristal.",
-      gambar: "https://files.eci.id/documents/product/best/webmi17t-12512tbl/1784542265-1.webp",
+      gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFpPl09vH6lB0SSllef4v_1tMnRmoGFeflxkZO3C49Jg&s=10",
     ),
   ].obs;
 

@@ -1,5 +1,5 @@
 import 'package:get/get.dart';
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 import 'package:flutter/widgets.dart';
 import 'package:pas_flutter/controller/list_produk_controller.dart';
 import 'package:pas_flutter/routes.dart';
@@ -23,22 +23,27 @@ class homePage extends StatelessWidget {
                 child: ListTile(
                   leading: Image.network(produk.gambar),
                   title: Text(produk.nama),
-                  subtitle: Text(produk.harga.toString()),
-                  onTap: () {
-                    Get.toNamed(Routes.transaksiPembelian, 
-                    arguments: {
-                      'nama': produk.nama,
-                      'harga': produk.harga,
-                      'gambar': produk.gambar,
-                      'deskripsi': produk.deskripsi,
-                    });
-                  }
+                  subtitle: Text('Rp ${produk.harga.toStringAsFixed(0)}'),
+                  trailing: ElevatedButton(
+                    onPressed: () {
+                      Get.toNamed(
+                        Routes.transaksiPembelian,
+                        arguments: {
+                          'nama': produk.nama,
+                          'harga': produk.harga,
+                          'gambar': produk.gambar,
+                          'deskripsi': produk.deskripsi,
+                        },
+                      );
+                    },
+                    child: Text('Bayar'),
+                  ),
                 ),
               );
             },
           ),
         ),
-      )
+      ),
     );
   }
 }
